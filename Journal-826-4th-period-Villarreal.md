@@ -6,3 +6,5 @@ What is computer science? It is the study and tinkering of computers.
 A command line is a different name for a terminal. You can use it to quickly find, make, and alter files that are in the computers data base. 
 8/28/2015
 Knowing linux commands is very important in this class because linux is the main operating system that we will be tinkering with. Practicing combinations of commands helps us learn how to us and work coding to better our skills in our class.
+8/31/2015
+Hazing is the forded humiliation of someone to join a group. I do not know. I have absolutely no idea.
