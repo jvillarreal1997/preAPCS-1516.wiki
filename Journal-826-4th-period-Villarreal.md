@@ -11,3 +11,5 @@ Hazing is the forded humiliation of someone to join a group. I do not know. I ha
 9/2/2015
 Creativity is the ability to make thinks of your imagination, not making a cut and past item.
 By thinking outside the box.
+9/3/2015
+I do not know, quite a predicament.
