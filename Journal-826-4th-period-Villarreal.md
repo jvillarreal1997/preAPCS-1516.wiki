@@ -13,3 +13,5 @@ Creativity is the ability to make thinks of your imagination, not making a cut a
 By thinking outside the box.
 9/3/2015
 I do not know, quite a predicament.
+9/4/2015
+Algorithmic art is art made by mathematical patterns.
