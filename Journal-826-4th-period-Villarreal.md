@@ -15,3 +15,5 @@ By thinking outside the box.
 I do not know, quite a predicament.
 9/4/2015
 Algorithmic art is art made by mathematical patterns.
+9/8/2015
+I have no idea to any of these things. 
